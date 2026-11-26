@@ -1,0 +1,83 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage[T2A]{fontenc} % Поддержка кириллицы
+\usepackage{xcolor} % Пакет для работы с цветами
+\usepackage{indentfirst}
+\usepackage[english,russian]{babel}
+\usepackage[colorlinks=true, citecolor=blue, urlcolor=blue, linkcolor=blue]{hyperref}
+\usepackage{graphicx}
+\usepackage{physics}
+\usepackage{amsmath,amssymb}
+\usepackage{float}
+\usepackage{titlesec}
+\usepackage{ulem}
+\usepackage{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shapes.multipart}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\setlist{nosep,leftmargin=*}
+\setlength{\parskip}{1pt}
+\setlength{\abovecaptionskip}{2pt}
+\setlength{\belowcaptionskip}{0pt}
+\setlength{\intextsep}{4pt}
+\setlength{\textfloatsep}{4pt}
+
+\geometry{top=2cm,bottom=2cm,left=3cm,right=1.5cm}
+
+\titleformat{\section}{\Large\bfseries\raggedright}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries\raggedright}{\thesubsection}{1em}{}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\titlespacing*{\subsection}{0pt}{4pt}{2pt}
+
+\begin{document}
+    \thispagestyle{empty}
+
+% Оформление титульного листа
+    \begin{center}
+    {\Large\textbf{ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ АВТОНОМНОЕ ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ}}
+        \\
+        {\Large\textbf{«НАЦИОНАЛЬНЫЙ ИССЛЕДОВАТЕЛЬСКИЙ УНИВЕРСИТЕТ ИТМО»}}\\[5mm]
+        {\large\text{ФАКУЛЬТЕТ ТЕХНОЛОГИЙ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА}}\\[5mm]
+        \includegraphics[scale=0.14]{itmo_logo.png}\\[30mm]
+        \rule{\textwidth}{0.4mm}\\[3mm]
+        {\Large\text{Отчёт по лабораторной работе № 4}}\\[3mm]
+        {\Large\text{по дисциплине ``Инженерия данных ``}}\\[3mm]
+        {\Large\text{Семестр 5}}\\[3mm]
+        \rule{\textwidth}{0.4mm}
+    \end{center}
+
+    \vfill
+
+    \begin{flushright}
+\begin{tabular}{rl}
+Выполнил & студент: \\
+& Мавров Артём Николаевич \\
+& гр. J3313\\
+& ИСУ 466574 \\
+Отчет сдан: & 26.11.2026 \\
+\end{tabular}
+\end{flushright}
+
+    \vfill
+
+    \begin{center}
+        \large Санкт-Петербург \\
+        \large 2026
+    \end{center}
+
+    \newpage
+
+    \tableofcontents
+    \newpage
+
+    \titleformat{\section}{\Large\bfseries\raggedright}{}{0em}{}
+    \titleformat{\subsection}{\large\bfseries\raggedright}{}{0em}{}
+
+    \include{work}
+
+    %\input{sources.tex}
+
+\end{document}

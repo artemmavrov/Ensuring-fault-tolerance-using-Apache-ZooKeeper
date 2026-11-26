@@ -1,0 +1,6 @@
+mode=fenced
+pause_timestamp=1795719595.097
+failover_seconds=9.704
+pause_seconds=40
+pointer_version=1
+pointer={"writer": "backup", "epoch": 2, "key": "results/lab4/c9ad801a993943cda99f747c72b308cf/backup.csv"}

@@ -1,0 +1,6 @@
+mode=unfenced
+pause_timestamp=1795719552.285
+failover_seconds=10.524
+pause_seconds=40
+pointer_version=2
+pointer={"writer": "primary", "epoch": 1, "key": "results/lab4/f3d7076b2ad947118a9bb39edbacd3d2/primary.csv"}

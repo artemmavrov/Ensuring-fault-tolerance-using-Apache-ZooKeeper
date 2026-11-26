@@ -1,0 +1,34 @@
+﻿name: lab4
+services:
+  zoo1:
+    image: zookeeper:3.9.6
+    hostname: zoo1
+    ports: ["2181:2181"]
+    environment: &common
+      ZOO_MY_ID: 1
+      ZOO_SERVERS: server.1=zoo1:2888:3888;2181 server.2=zoo2:2888:3888;2181 server.3=zoo3:2888:3888;2181
+      ZOO_4LW_COMMANDS_WHITELIST: srvr,ruok
+    volumes: ["zoo1-data:/data", "zoo1-log:/datalog"]
+  zoo2:
+    image: zookeeper:3.9.6
+    hostname: zoo2
+    ports: ["2182:2181"]
+    environment:
+      <<: *common
+      ZOO_MY_ID: 2
+    volumes: ["zoo2-data:/data", "zoo2-log:/datalog"]
+  zoo3:
+    image: zookeeper:3.9.6
+    hostname: zoo3
+    ports: ["2183:2181"]
+    environment:
+      <<: *common
+      ZOO_MY_ID: 3
+    volumes: ["zoo3-data:/data", "zoo3-log:/datalog"]
+volumes:
+  zoo1-data:
+  zoo1-log:
+  zoo2-data:
+  zoo2-log:
+  zoo3-data:
+  zoo3-log:

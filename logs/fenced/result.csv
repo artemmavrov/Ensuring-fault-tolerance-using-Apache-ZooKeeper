@@ -1,0 +1,787 @@
+skill_1,skill_2,vacancies
+afnetworking,alamofire,1
+afnetworking,cocoapods,1
+afnetworking,git,1
+afnetworking,ios,1
+afnetworking,ios sdk,1
+afnetworking,storyboard/xib,1
+afnetworking,swift,1
+afnetworking,xcode,1
+alamofire,cocoapods,1
+alamofire,git,1
+alamofire,ios,1
+alamofire,ios sdk,1
+alamofire,storyboard/xib,1
+alamofire,swift,1
+alamofire,xcode,1
+android,android sdk,18
+android,android view,1
+android,aosp,1
+android,api,2
+android,c++,1
+android,cicerone,1
+android,clean architecture,4
+android,coroutines,2
+android,dagger,2
+android,dagger2,4
+android,dart,3
+android,flutter,4
+android,git,10
+android,gradle,2
+android,http,3
+android,huawei,1
+android,ios,10
+android,java,10
+android,java se,2
+android,javascript,2
+android,jetpack compose,1
+android,jetpack navigation,1
+android,json,4
+android,jssip,1
+android,kotlin,30
+android,"kotlin android sdk, android jetpack coroutines dagger2 adapter delegates room mvvm, cle",1
+android,kotlin coroutine,3
+android,kotlin multiplatform,2
+android,mobile developer,1
+android,ms sql,1
+android,mvi,4
+android,mvp,8
+android,mvvm,10
+android,mysql,1
+android,objective-c,1
+android,react,1
+android,react native,2
+android,redux,1
+android,rest,4
+android,rest api,3
+android,retrofit,3
+android,room service,1
+android,rxjava,6
+android,soap,1
+android,solid,3
+android,sql,3
+android,sqlite,2
+android,swift,6
+android,teamleading,2
+android,typescript,2
+android,ui-тесты,1
+android,unit testing,1
+android,unit-тестировании,1
+android,webrtc,1
+android,websocket,1
+android,аналитическое мышление,2
+android,английский язык,3
+android,база данных: oracle,2
+android,базы данных,2
+android,желание расти и развиваться,1
+android,мобильные приложения,1
+android,разработка нового продукта,2
+android,разработка по,2
+android,разработка технических заданий,1
+android,руководство командой разработчиков,1
+android,управление командой,1
+android sdk,clean architecture,3
+android sdk,coroutines,1
+android sdk,dagger,1
+android sdk,dagger2,2
+android sdk,docker,1
+android sdk,git,10
+android sdk,gitlab,1
+android sdk,gradle,2
+android sdk,http,3
+android sdk,java,12
+android sdk,java se,2
+android sdk,jetpack compose,2
+android sdk,json,2
+android sdk,kotlin,20
+android sdk,mvi,2
+android sdk,mvp,2
+android sdk,mvvm,4
+android sdk,rest,3
+android sdk,rest api,3
+android sdk,retrofit,2
+android sdk,room,1
+android sdk,rxjava,2
+android sdk,solid,3
+android sdk,sql,2
+android sdk,sqlite,2
+android sdk,unit testing,1
+android sdk,websocket,1
+android sdk,youtrack,1
+android sdk,аналитическое мышление,2
+android sdk,английский язык,3
+android sdk,база данных: oracle,2
+android sdk,базы данных,2
+android sdk,желание расти и развиваться,1
+android sdk,разработка нового продукта,2
+android sdk,разработка по,2
+android sdk,сoroutines,1
+android view,dagger,1
+android view,jetpack navigation,1
+android view,kotlin,1
+android view,mvi,1
+android view,mvp,1
+android view,mvvm,1
+android view,retrofit,1
+android view,ui-тесты,1
+android view,unit-тестировании,1
+aosp,c++,1
+aosp,java,1
+api,git,1
+api,https,1
+api,ios,3
+api,json,2
+api,kotlin,2
+api,objective-c,1
+api,rest api,1
+api,swift,4
+api,uikit,1
+api,английский язык,1
+async/await,coredata,1
+async/await,gcd,1
+async/await,ios,1
+async/await,rxswift,1
+async/await,solid,1
+axios,git,1
+axios,moment,1
+axios,react native,1
+axios,redux,1
+axios,rest api,1
+blockchain,css,1
+blockchain,es6,1
+blockchain,git,1
+blockchain,javascript,1
+blockchain,less,1
+blockchain,mobx,1
+blockchain,react,1
+blockchain,react native,1
+blockchain,redux,1
+blockchain,rest api,1
+blockchain,scss,1
+blockchain,typescript,1
+blockchain,web3,1
+c++,java,1
+ci/cd,ios,2
+ci/cd,realm,1
+ci/cd,rxswift,1
+ci/cd,swift,1
+ci/cd,unit testing,1
+cicerone,dagger2,1
+cicerone,kotlin,1
+cicerone,mvp,1
+cicerone,mvvm,1
+cicerone,room service,1
+clean architecture,dagger2,2
+clean architecture,dart,1
+clean architecture,flutter,1
+clean architecture,git,2
+clean architecture,ios,1
+clean architecture,java,2
+clean architecture,kotlin,4
+clean architecture,mvi,1
+clean architecture,mvp,1
+clean architecture,mvvm,1
+clean architecture,rest api,2
+clean architecture,rxjava,1
+clean architecture,solid,2
+clean architecture,swift,1
+clean architecture,мобильные приложения,1
+cocoapods,git,1
+cocoapods,ios,1
+cocoapods,ios sdk,1
+cocoapods,storyboard/xib,1
+cocoapods,swift,1
+cocoapods,xcode,1
+combine,ios,1
+combine,mvvm,1
+combine,objective-c,1
+combine,rxswift,1
+combine,swift,2
+combine,uikit,1
+core data,solid,1
+core data,swift,1
+coredata,gcd,1
+coredata,ios,1
+coredata,rxswift,1
+coredata,solid,1
+coroutines,dagger,1
+coroutines,kotlin,2
+coroutines,retrofit,1
+coroutines,unit testing,1
+coroutines,управление командой,1
+css,es6,1
+css,git,1
+css,javascript,1
+css,less,1
+css,mobx,1
+css,react,1
+css,react native,1
+css,redux,1
+css,rest api,1
+css,scss,1
+css,typescript,1
+css,web3,1
+dagger,jetpack navigation,1
+dagger,kotlin,2
+dagger,mvi,1
+dagger,mvp,1
+dagger,mvvm,1
+dagger,retrofit,2
+dagger,ui-тесты,1
+dagger,unit testing,1
+dagger,unit-тестировании,1
+dagger2,git,2
+dagger2,java,2
+dagger2,kotlin,4
+dagger2,mvp,1
+dagger2,mvvm,1
+dagger2,rest api,2
+dagger2,room service,1
+dagger2,rxjava,1
+dagger2,solid,2
+dart,firebase,1
+dart,flutter,7
+dart,git,2
+dart,ios,3
+dart,java,1
+dart,java script,1
+dart,json,1
+dart,json api,1
+dart,kotlin,1
+dart,mvi,1
+dart,mvp,1
+dart,mvvm,1
+dart,rest api,1
+dart,swift,2
+dart,желание работать и развиваться,1
+dart,мобильные приложения,1
+dart,ооп,1
+docker,gitlab,1
+docker,jetpack compose,1
+docker,kotlin,1
+docker,room,1
+docker,youtrack,1
+docker,сoroutines,1
+dry,git,1
+dry,gitlab,1
+dry,http,1
+dry,kiss,1
+dry,kotlin,1
+dry,rest,1
+dry,solid,1
+dry,swift,1
+es6,git,1
+es6,javascript,1
+es6,less,1
+es6,mobx,1
+es6,react,1
+es6,react native,1
+es6,redux,1
+es6,rest api,1
+es6,scss,1
+es6,typescript,1
+es6,web3,1
+firebase,flutter,1
+firebase,java script,1
+firebase,json,1
+firebase,json api,1
+firebase,rest api,1
+firebase,желание работать и развиваться,1
+flutter,git,3
+flutter,huawei,1
+flutter,ios,4
+flutter,java,1
+flutter,java script,1
+flutter,json,1
+flutter,json api,1
+flutter,kotlin,2
+flutter,laravel,1
+flutter,mvi,1
+flutter,mvp,1
+flutter,mvvm,1
+flutter,rest api,1
+flutter,sql,1
+flutter,swift,3
+flutter,аналитическое мышление,1
+flutter,желание работать и развиваться,1
+flutter,мобильные приложения,1
+flutter,ооп,1
+flutter,разработка по,1
+flutter,тайм-менеджмент,1
+flutter,тестирование,1
+gcd,ios,3
+gcd,mvp,2
+gcd,mvvm,2
+gcd,rxswift,1
+gcd,solid,1
+gcd,swift,2
+gcd,xсode,2
+gcd,ооп,2
+git,gitlab,1
+git,html,1
+git,http,1
+git,huawei,1
+git,ios,8
+git,ios sdk,1
+git,java,6
+git,javascript,3
+git,kiss,1
+git,kotlin,14
+git,less,1
+git,mobx,1
+git,moment,1
+git,ms sql,1
+git,mvi,2
+git,mvp,2
+git,mvvm,7
+git,mysql,1
+git,objc,1
+git,objective-c,2
+git,react,2
+git,react native,4
+git,redux,2
+git,rest,1
+git,rest api,5
+git,retrofit,1
+git,rxjava,1
+git,scrum,1
+git,scss,1
+git,solid,4
+git,sql,1
+git,sqlite,2
+git,storyboard/xib,1
+git,swift,12
+git,typescript,2
+git,uikit,1
+git,viper,1
+git,vuejs,1
+git,web3,1
+git,xcode,1
+git,английский язык,2
+git,желание расти и развиваться,1
+git,ооп,3
+git,разработка технических заданий,1
+gitlab,http,1
+gitlab,jetpack compose,1
+gitlab,kiss,1
+gitlab,kotlin,2
+gitlab,rest,1
+gitlab,room,1
+gitlab,solid,1
+gitlab,swift,1
+gitlab,youtrack,1
+gitlab,сoroutines,1
+gradle,java,2
+gradle,kotlin,2
+html,javascript,1
+html,react native,1
+http,java,3
+http,java se,2
+http,json,2
+http,kiss,1
+http,kotlin,1
+http,rest,4
+http,rest api,1
+http,solid,1
+http,sql,2
+http,swift,1
+http,websocket,1
+http,аналитическое мышление,2
+http,английский язык,2
+http,база данных: oracle,2
+http,базы данных,2
+http,разработка нового продукта,2
+http,разработка по,2
+https,swift,1
+https,uikit,1
+huawei,ios,1
+huawei,kotlin,1
+huawei,sql,1
+huawei,swift,1
+ios,ios sdk,1
+ios,javascript,1
+ios,json,2
+ios,jssip,1
+ios,kotlin,5
+ios,kotlin multiplatform,2
+ios,mobile developer,1
+ios,mvi,1
+ios,mvp,3
+ios,mvvm,6
+ios,objc,1
+ios,objective-c,6
+ios,react,1
+ios,react native,2
+ios,realm,1
+ios,redux,1
+ios,rest api,1
+ios,rxswift,2
+ios,solid,2
+ios,sql,1
+ios,storyboard/xib,1
+ios,swift,26
+ios,teamleading,2
+ios,typescript,2
+ios,uikit,1
+ios,unit testing,2
+ios,viper,3
+ios,webrtc,1
+ios,xcode,4
+ios,xсode,2
+ios,английский язык,1
+ios,высшее образование,1
+ios,желание работать и зарабатывать,1
+ios,желание работать и развиваться,1
+ios,мобильные приложения,1
+ios,ооп,4
+ios,работа в команде,1
+ios,соблюдение сроков,1
+ios,умение находить общий язык,1
+ios,умение работать в команде,1
+ios sdk,storyboard/xib,1
+ios sdk,swift,1
+ios sdk,xcode,1
+java,java se,2
+java,json,2
+java,kotlin,9
+java,mvvm,1
+java,rest,3
+java,rest api,3
+java,retrofit,1
+java,rxjava,1
+java,solid,3
+java,sql,2
+java,websocket,1
+java,аналитическое мышление,2
+java,английский язык,2
+java,база данных: oracle,2
+java,базы данных,2
+java,разработка нового продукта,2
+java,разработка по,2
+java script,json,1
+java script,json api,1
+java script,rest api,1
+java script,желание работать и развиваться,1
+java se,json,2
+java se,rest,2
+java se,sql,2
+java se,аналитическое мышление,2
+java se,английский язык,2
+java se,база данных: oracle,2
+java se,базы данных,2
+java se,разработка нового продукта,2
+java se,разработка по,2
+javascript,less,1
+javascript,mobx,1
+javascript,react,3
+javascript,react native,6
+javascript,redux,2
+javascript,rest,1
+javascript,rest api,1
+javascript,scss,1
+javascript,soap,1
+javascript,typescript,5
+javascript,vuejs,1
+javascript,web3,1
+jetpack compose,kotlin,3
+jetpack compose,kotlin coroutine,1
+jetpack compose,mvp,1
+jetpack compose,mvvm,1
+jetpack compose,room,1
+jetpack compose,youtrack,1
+jetpack compose,сoroutines,1
+jetpack navigation,kotlin,1
+jetpack navigation,mvi,1
+jetpack navigation,mvp,1
+jetpack navigation,mvvm,1
+jetpack navigation,retrofit,1
+jetpack navigation,ui-тесты,1
+jetpack navigation,unit-тестировании,1
+"js, ts",react,1
+"js, ts",react native,1
+json,json api,1
+json,kotlin,2
+json,rest,2
+json,rest api,1
+json,sql,2
+json,swift,2
+json,аналитическое мышление,2
+json,английский язык,2
+json,база данных: oracle,2
+json,базы данных,2
+json,желание работать и развиваться,1
+json,разработка нового продукта,2
+json,разработка по,2
+json api,rest api,1
+json api,желание работать и развиваться,1
+jssip,mobile developer,1
+jssip,objective-c,1
+jssip,react,1
+jssip,react native,1
+jssip,redux,1
+jssip,swift,1
+jssip,typescript,1
+jssip,webrtc,1
+kiss,kotlin,1
+kiss,rest,1
+kiss,solid,1
+kiss,swift,1
+kotlin,kotlin coroutine,3
+kotlin,ms sql,1
+kotlin,mvi,4
+kotlin,mvp,8
+kotlin,mvvm,11
+kotlin,mysql,1
+kotlin,rest,1
+kotlin,rest api,2
+kotlin,retrofit,3
+kotlin,room,1
+kotlin,room service,1
+kotlin,rxjava,6
+kotlin,solid,4
+kotlin,sql,1
+kotlin,sqlite,2
+kotlin,swift,6
+kotlin,ui-тесты,1
+kotlin,unit testing,1
+kotlin,unit-тестировании,1
+kotlin,youtrack,1
+kotlin,английский язык,1
+kotlin,желание расти и развиваться,1
+kotlin,мобильные приложения,1
+kotlin,разработка технических заданий,1
+kotlin,руководство командой разработчиков,1
+kotlin,сoroutines,1
+kotlin,управление командой,1
+kotlin coroutine,mvp,3
+kotlin coroutine,mvvm,3
+kotlin coroutine,rxjava,2
+kotlin multiplatform,teamleading,2
+laravel,аналитическое мышление,1
+laravel,разработка по,1
+laravel,тайм-менеджмент,1
+laravel,тестирование,1
+less,mobx,1
+less,react,1
+less,react native,1
+less,redux,1
+less,rest api,1
+less,scss,1
+less,typescript,1
+less,web3,1
+mobile developer,objective-c,1
+mobile developer,react,1
+mobile developer,react native,1
+mobile developer,redux,1
+mobile developer,swift,1
+mobile developer,typescript,1
+mobile developer,webrtc,1
+mobx,react,4
+mobx,react native,4
+mobx,redux,1
+mobx,rest api,1
+mobx,scss,1
+mobx,typescript,4
+mobx,web3,1
+moment,react native,1
+moment,redux,1
+moment,rest api,1
+ms sql,mysql,1
+ms sql,разработка технических заданий,1
+mvi,mvp,4
+mvi,mvvm,4
+mvi,retrofit,1
+mvi,sqlite,2
+mvi,swift,1
+mvi,ui-тесты,1
+mvi,unit-тестировании,1
+mvi,мобильные приложения,1
+mvp,mvvm,10
+mvp,retrofit,1
+mvp,room service,1
+mvp,rxjava,2
+mvp,sqlite,2
+mvp,swift,3
+mvp,ui-тесты,1
+mvp,unit-тестировании,1
+mvp,xсode,2
+mvp,мобильные приложения,1
+mvp,ооп,2
+mvvm,objc,1
+mvvm,retrofit,2
+mvvm,room service,1
+mvvm,rxjava,3
+mvvm,solid,1
+mvvm,sqlite,2
+mvvm,swift,7
+mvvm,ui-тесты,1
+mvvm,unit-тестировании,1
+mvvm,viper,1
+mvvm,xсode,2
+mvvm,английский язык,1
+mvvm,желание расти и развиваться,1
+mvvm,мобильные приложения,1
+mvvm,ооп,2
+mysql,разработка технических заданий,1
+objc,swift,1
+objc,viper,1
+objective-c,react,1
+objective-c,react native,1
+objective-c,redux,1
+objective-c,rest api,1
+objective-c,swift,6
+objective-c,typescript,1
+objective-c,uikit,1
+objective-c,viper,1
+objective-c,webrtc,1
+objective-c,xcode,2
+objective-c,английский язык,1
+objective-c,высшее образование,1
+objective-c,желание работать и зарабатывать,1
+objective-c,желание работать и развиваться,1
+objective-c,соблюдение сроков,1
+objective-c,умение находить общий язык,1
+react,react native,8
+react,redux,2
+react,rest api,1
+react,scss,1
+react,swift,1
+react,typescript,7
+react,vuejs,1
+react,web3,1
+react,webrtc,1
+react native,redux,4
+react native,rest api,2
+react native,scss,1
+react native,swift,1
+react native,typescript,9
+react native,vuejs,1
+react native,web3,1
+react native,webrtc,1
+realm,rxswift,1
+realm,swift,1
+realm,unit testing,1
+redux,rest api,2
+redux,scss,1
+redux,swift,1
+redux,typescript,3
+redux,web3,1
+redux,webrtc,1
+rest,rest api,1
+rest,soap,1
+rest,solid,1
+rest,sql,2
+rest,swift,1
+rest,websocket,1
+rest,аналитическое мышление,2
+rest,английский язык,2
+rest,база данных: oracle,2
+rest,базы данных,2
+rest,разработка нового продукта,2
+rest,разработка по,2
+rest api,scss,1
+rest api,solid,2
+rest api,swift,1
+rest api,typescript,1
+rest api,web3,1
+rest api,websocket,1
+rest api,английский язык,1
+rest api,желание работать и развиваться,1
+retrofit,rxjava,1
+retrofit,solid,1
+retrofit,ui-тесты,1
+retrofit,unit testing,1
+retrofit,unit-тестировании,1
+room,youtrack,1
+room,сoroutines,1
+rxjava,solid,1
+rxjava,руководство командой разработчиков,1
+rxswift,solid,1
+rxswift,swift,1
+rxswift,unit testing,1
+scrum,swift,1
+scrum,ооп,1
+scss,typescript,1
+scss,web3,1
+solid,swift,3
+solid,unit testing,1
+solid,viper,1
+sql,swift,1
+sql,аналитическое мышление,2
+sql,английский язык,2
+sql,база данных: oracle,2
+sql,базы данных,2
+sql,разработка нового продукта,2
+sql,разработка по,2
+storyboard/xib,swift,1
+storyboard/xib,xcode,1
+swift,swiftui,1
+swift,typescript,1
+swift,uikit,3
+swift,unit testing,2
+swift,viper,3
+swift,webrtc,1
+swift,xcode,4
+swift,xсode,2
+swift,английский язык,1
+swift,высшее образование,1
+swift,желание работать и зарабатывать,1
+swift,желание работать и развиваться,1
+swift,мобильные приложения,1
+swift,ооп,6
+swift,работа в команде,1
+swift,соблюдение сроков,1
+swift,умение находить общий язык,1
+swift,умение работать в команде,1
+typescript,vuejs,1
+typescript,web3,1
+typescript,webrtc,1
+ui-тесты,unit-тестировании,1
+unit testing,viper,1
+viper,xcode,1
+viper,высшее образование,1
+viper,желание работать и зарабатывать,1
+viper,желание работать и развиваться,1
+viper,соблюдение сроков,1
+viper,умение находить общий язык,1
+xcode,высшее образование,1
+xcode,желание работать и зарабатывать,1
+xcode,желание работать и развиваться,1
+xcode,соблюдение сроков,1
+xcode,умение находить общий язык,1
+xсode,ооп,2
+youtrack,сoroutines,1
+аналитическое мышление,английский язык,2
+аналитическое мышление,база данных: oracle,2
+аналитическое мышление,базы данных,2
+аналитическое мышление,разработка нового продукта,2
+аналитическое мышление,разработка по,3
+аналитическое мышление,тайм-менеджмент,1
+аналитическое мышление,тестирование,1
+английский язык,база данных: oracle,2
+английский язык,базы данных,2
+английский язык,желание расти и развиваться,1
+английский язык,разработка нового продукта,2
+английский язык,разработка по,2
+база данных: oracle,базы данных,2
+база данных: oracle,разработка нового продукта,2
+база данных: oracle,разработка по,2
+базы данных,разработка нового продукта,2
+базы данных,разработка по,2
+высшее образование,желание работать и зарабатывать,1
+высшее образование,желание работать и развиваться,1
+высшее образование,соблюдение сроков,1
+высшее образование,умение находить общий язык,1
+желание работать и зарабатывать,желание работать и развиваться,1
+желание работать и зарабатывать,соблюдение сроков,1
+желание работать и зарабатывать,умение находить общий язык,1
+желание работать и развиваться,соблюдение сроков,1
+желание работать и развиваться,умение находить общий язык,1
+ооп,работа в команде,1
+ооп,умение работать в команде,1
+работа в команде,умение работать в команде,1
+разработка нового продукта,разработка по,2
+разработка по,тайм-менеджмент,1
+разработка по,тестирование,1
+соблюдение сроков,умение находить общий язык,1
+тайм-менеджмент,тестирование,1

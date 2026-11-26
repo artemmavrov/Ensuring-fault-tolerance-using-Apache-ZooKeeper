@@ -1,0 +1,12 @@
+1795719551.141 primary session=CONNECTED requested_timeout_ms=10000
+1795719551.161 primary LEADER epoch=1 expected_pointer_version=0
+1795719551.709 primary CHECKPOINT split=0
+1795719592.289 primary RESTORED split=1
+1795719592.291 primary RESTORED split=2
+1795719592.294 primary RESTORED split=3
+1795719592.296 primary RESTORED split=4
+1795719592.298 primary RESTORED split=5
+1795719592.299 primary RESTORED split=6
+1795719592.328 primary RESULT pairs=786 occurrences=1422 differences=0
+1795719592.589 primary STORED key=results/lab4/f3d7076b2ad947118a9bb39edbacd3d2/primary.csv differences=0
+1795719592.598 primary WROTE RESULT pointer_version=2

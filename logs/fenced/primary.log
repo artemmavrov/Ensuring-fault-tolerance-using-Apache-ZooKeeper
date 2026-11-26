@@ -1,0 +1,12 @@
+1795719593.794 primary session=CONNECTED requested_timeout_ms=10000
+1795719593.818 primary LEADER epoch=1 expected_pointer_version=0
+1795719594.519 primary CHECKPOINT split=0
+1795719635.100 primary RESTORED split=1
+1795719635.103 primary RESTORED split=2
+1795719635.104 primary RESTORED split=3
+1795719635.105 primary RESTORED split=4
+1795719635.106 primary RESTORED split=5
+1795719635.107 primary RESTORED split=6
+1795719635.129 primary RESULT pairs=786 occurrences=1422 differences=0
+1795719635.390 primary STORED key=results/lab4/c9ad801a993943cda99f747c72b308cf/primary.csv differences=0
+1795719635.396 primary BadVersionError stale write rejected epoch=1 expected_version=0

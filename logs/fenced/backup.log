@@ -1,0 +1,12 @@
+1795719595.076 backup session=CONNECTED requested_timeout_ms=10000
+1795719604.801 backup LEADER epoch=2 expected_pointer_version=0
+1795719604.996 backup RESTORED split=0
+1795719605.422 backup CHECKPOINT split=1
+1795719606.873 backup CHECKPOINT split=2
+1795719608.349 backup CHECKPOINT split=3
+1795719609.750 backup CHECKPOINT split=4
+1795719611.096 backup CHECKPOINT split=5
+1795719612.285 backup CHECKPOINT split=6
+1795719613.309 backup RESULT pairs=786 occurrences=1422 differences=0
+1795719613.576 backup STORED key=results/lab4/c9ad801a993943cda99f747c72b308cf/backup.csv differences=0
+1795719613.583 backup WROTE RESULT pointer_version=1
